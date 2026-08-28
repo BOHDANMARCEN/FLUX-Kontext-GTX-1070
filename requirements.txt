@@ -1,0 +1,5 @@
+gradio>=5.0,<7
+huggingface-hub>=0.34
+hf-xet>=1.1
+Pillow>=10.4
+psutil>=6.0

@@ -1,0 +1,5 @@
+FLUX-Kontext-GTX1070 Portable
+Build: 2026-08-28
+Engine: stable-diffusion.cpp master-829-0a565f2
+Transformer: FLUX.1-Kontext-dev Q3_K_S GGUF
+Target: Windows x64 / NVIDIA CUDA / GTX 1070 8GB-class Pascal

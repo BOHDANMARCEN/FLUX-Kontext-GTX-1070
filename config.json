@@ -1,0 +1,37 @@
+{
+  "app_name": "FLUX Kontext GTX1070",
+  "host": "127.0.0.1",
+  "port": 7860,
+  "engine": {
+    "project": "leejet/stable-diffusion.cpp",
+    "release_tag": "master-829-0a565f2",
+    "build_commit": "0a565f2",
+    "cuda_asset": "sd-master-0a565f2-bin-win-cuda12-x64.zip",
+    "cudart_asset": "cudart-sd-bin-win-cu12-x64.zip"
+  },
+  "models": {
+    "diffusion": {
+      "repo": "QuantStack/FLUX.1-Kontext-dev-GGUF",
+      "filename": "flux1-kontext-dev-Q3_K_S.gguf"
+    },
+    "clip_l": {
+      "repo": "comfyanonymous/flux_text_encoders",
+      "filename": "clip_l.safetensors"
+    },
+    "t5xxl": {
+      "repo": "comfyanonymous/flux_text_encoders",
+      "filename": "t5xxl_fp16.safetensors"
+    },
+    "vae": {
+      "repo": "second-state/FLUX.1-schnell-GGUF",
+      "filename": "ae.safetensors"
+    }
+  },
+  "defaults": {
+    "resolution": "512x512",
+    "steps": 12,
+    "guidance": 2.5,
+    "seed": 42,
+    "cfg_scale": 1.0
+  }
+}
